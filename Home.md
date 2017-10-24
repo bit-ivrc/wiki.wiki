@@ -1,0 +1,21 @@
+Welcome to the IVRC wiki!
+
+
+## [Working Environment and Recommended tools]()
+1. OS: Ubuntu 16.04 LTS  
+2. ROS:  kinetic
+3. Simulator: [Vrep](http://www.coppeliarobotics.com/) A user-friendly Simulator for testing algorithms.
+4. Recommended programming language: C++, C, Python, Julia, Matlab, Bash
+5. C++ IDE: Clion ([EDU Account Application Entrance](https://www.jetbrains.com/student/)) The Best IDE for cmake based c++ projects, works like a charm for ROS.
+6. Documentation: `ivrc_wiki` and `Latex`
+7. Literature Management: [Mendeley](https://www.mendeley.com)
+8. Data analysis: [Matplolib](https://matplotlib.org/) (Python)
+
+## [Beginner Level]()
+1. [Learn Linux](http://cn.linux.vbird.org/linux_basic/linux_basic.php)  
+Learn the basic notion and operations about linux.
+2. Sign up for a new github account and get the student developer pack for free ([Student Developer Pack Discount](https://education.github.com/pack))
+3. [Git and Github Tutorial](https://blog.udacity.com/2015/06/a-beginners-git-github-tutorial.html)  
+Learn how to use git with github.  
+4. [Set ssh key](https://help.github.com/articles/connecting-to-github-with-ssh/) (**_Note: You have to create a ssh key to do operations like `git clone git@github.com:xx/xxx`!_**)  
+There are two ways cloning codes from bit-ivrc: https and ssh. Please read [this](https://help.github.com/articles/which-remote-url-should-i-use/) for the differences. We recommend to use `ssh`.
