@@ -9,7 +9,7 @@ A user-friendly simulator for testing algorithms.
 4. Recommended Programming Language: C++, C, Python, Julia, Matlab, Bash
 5. C++ IDE: Clion ([EDU Account Application Entrance](https://www.jetbrains.com/student/))  
 The best IDE for cmake based c++ projects, works like a charm for ROS. You have to launch Clion from command line to load the ROS environment variables.
-6. Documentation: `ivrc_wiki` and `Latex`
+6. Documentation: `wiki` and `Latex`
 7. Literature Management: [Mendeley](https://www.mendeley.com)
 8. Data Analysis: [Matplolib](https://matplotlib.org/) (Python)
 
