@@ -15,7 +15,7 @@ The best IDE for cmake based c++ projects, works like a charm for ROS. You have 
 
 ## [Beginner Level]()
 1. [Learn Linux](http://cn.linux.vbird.org/linux_basic/linux_basic.php)  
-Learn the basic notion and operations about linux.
+Learn the basic notions and operations about linux.
 2. Sign up for a new github account and get the student developer pack for free ([Student Developer Pack Discount](https://education.github.com/pack))
 3. [Git and Github Tutorial](https://blog.udacity.com/2015/06/a-beginners-git-github-tutorial.html)  
 Learn how to use git with github.  
