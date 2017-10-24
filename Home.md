@@ -5,7 +5,7 @@ Welcome to the IVRC wiki!
 1. OS: Ubuntu 16.04 LTS  
 2. ROS:  kinetic
 3. Simulator: [Vrep](http://www.coppeliarobotics.com/)   
-A user-friendly Simulator for Testing Algorithms.
+A user-friendly simulator for testing algorithms.
 4. Recommended Programming Language: C++, C, Python, Julia, Matlab, Bash
 5. C++ IDE: Clion ([EDU Account Application Entrance](https://www.jetbrains.com/student/))  
 The best IDE for cmake based c++ projects, works like a charm for ROS.
