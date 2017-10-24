@@ -4,9 +4,11 @@ Welcome to the IVRC wiki!
 ## [Working Environment and Recommended tools]()
 1. OS: Ubuntu 16.04 LTS  
 2. ROS:  kinetic
-3. Simulator: [Vrep](http://www.coppeliarobotics.com/) A user-friendly Simulator for testing algorithms.
+3. Simulator: [Vrep](http://www.coppeliarobotics.com/)   
+A user-friendly Simulator for testing algorithms.
 4. Recommended programming language: C++, C, Python, Julia, Matlab, Bash
-5. C++ IDE: Clion ([EDU Account Application Entrance](https://www.jetbrains.com/student/)) The Best IDE for cmake based c++ projects, works like a charm for ROS.
+5. C++ IDE: Clion ([EDU Account Application Entrance](https://www.jetbrains.com/student/))  
+The Best IDE for cmake based c++ projects, works like a charm for ROS.
 6. Documentation: `ivrc_wiki` and `Latex`
 7. Literature Management: [Mendeley](https://www.mendeley.com)
 8. Data analysis: [Matplolib](https://matplotlib.org/) (Python)
