@@ -23,5 +23,5 @@ Learn how to use git with github.
 There are two ways cloning codes from bit-ivrc: https and ssh. Please read [this](https://help.github.com/articles/which-remote-url-should-i-use/) for the differences. We recommend to use `ssh`.
 5. [Git Workflow](https://guides.github.com/introduction/flow/)  
 This explains our work flow with git and github in group.　You can also read [this](https://github.com/thejameskyle/git-workflow) for more information. 
-6. [Programming Guideline](https://google.github.io/styleguide/cppguide.html)(English), [Chinese Version]()
+6. [Programming Guideline](https://google.github.io/styleguide/cppguide.html)(English), [Chinese Version](https://zh-google-styleguide.readthedocs.io/en/latest/google-shell-styleguide/contents/)
 7. [ROS tutorials](http://wiki.ros.org/)
