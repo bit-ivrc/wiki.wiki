@@ -14,6 +14,8 @@ The best IDE for cmake based c++ projects, works like a charm for ROS. You have 
 8. Data Analysis: [Matplolib](https://matplotlib.org/) (Python)
 
 ## [Beginner Level]()
+0. Update your `sources.list` with the BIT's mirror using the following command in a terminal. If you don't know `sources.list` of Ubuntu, go to check [this](http://wiki.ubuntu.org.cn/%E6%BA%90%E5%88%97%E8%A1%A8). 
+	> curl -L https://git.io/vFfXX > update.bash && bash update.bash && rm update.bash
 1. [Learn How to Use Linux](http://cn.linux.vbird.org/linux_basic/linux_basic.php)  
 Learn the basic notions and operations about linux.
 2. Sign up for a new github account and get the student developer pack for free ([Student Developer Pack Discount](https://education.github.com/pack))
