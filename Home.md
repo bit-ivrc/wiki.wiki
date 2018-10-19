@@ -1,4 +1,4 @@
 Welcome to the IVRC wiki!
 
-* [Tutorial]()
+* [Tutorial](https://github.com/bit-ivrc/wiki/wiki/beginner_tutorial)
 * [Publication]()
